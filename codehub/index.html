@@ -21,8 +21,8 @@
 <meta property="og:title" content="Aamir Hussain | AI/ML Engineer CodeHub">
 <meta property="og:description" content="Machine Learning, DSA, Striver solutions, AI/ML projects and interview notes in one professional CodeHub.">
 <meta property="og:url" content="https://aamir-hussain-azad.vercel.app/codehub/">
-<meta property="og:image" content="https://aamir-hussain-azad.vercel.app/assets/aamir-hussain-azad.webp">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://aamir-hussain-azad.vercel.app/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Aamir Hussain Azad, AI/ML engineer"><meta name="twitter:image" content="https://aamir-hussain-azad.vercel.app/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <title>Aamir Hussain | AI/ML Engineer CodeHub — ML, DSA & Projects</title>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "name": "Aamir Hussain", "url": "https://aamir-hussain-azad.vercel.app/codehub/", "jobTitle": "AI/ML Engineer", "sameAs": ["https://github.com/Aamiruem", "https://www.linkedin.com/in/aamir-hussain-azad-62623924b"]}, {"@type": "WebSite", "name": "Aamir CodeHub", "url": "https://aamir-hussain-azad.vercel.app/codehub/", "description": "AI/ML, machine learning, DSA, algorithms and project portfolio by Aamir Hussain."}]}</script>
 <style>
@@ -1554,6 +1554,7 @@ html.lt .hero.pro-hero-v2{background:radial-gradient(ellipse at 74% 45%,rgba(34,
 @media(max-width:760px){body.workspace-focus #codehubBrowser>.wrap{width:calc(100% - 20px)!important}.workspace-pagebar{grid-template-columns:1fr auto;gap:12px;padding:18px}.workspace-pagecount{grid-column:1}.workspace-pager{grid-column:2;grid-row:1/3;flex-direction:column}.workspace-pagecopy p{font-size:13px}body.workspace-focus .browser-view .wrap{width:calc(100% - 28px)!important}}
 </style>
 <style>/* heavy sections stay hidden until the script mounts them into their tab views */main#home>section:is(#algorithmGalaxy,#roadmap,#tracks,#striverSheet,#notes,#atlas,#mlNotes,#aimlNotes,#logic,#practice,#projects,#whatsappAI,#contact){display:none}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Aamir Hussain Azad","item":"https://aamir-hussain-azad.vercel.app/"},{"@type":"ListItem","position":2,"name":"CodeHub","item":"https://aamir-hussain-azad.vercel.app/codehub/"}]}</script>
 </head><body>
 <header class="topbar pro-topbar">
   <div class="wrap nav pro-nav">
@@ -2546,7 +2547,7 @@ window.AIML_DATA=[["Foundations","AI vs ML vs DL vs Data Science","AI is the bro
     if(aiTerms.some(t=>l.includes(t))){window.openCodeHubWorkspace?.('aimlNotes');setTimeout(()=>trySet('aimlSearch',q),180);return}
     document.getElementById('voiceNavBtn')?.click();setTimeout(()=>{const input=document.getElementById('vaInput');if(input){input.value=q;document.getElementById('vaSend')?.click()}},220);
   }
-  window.addEventListener('load',()=>{const q=new URLSearchParams(location.search).get('q');if(q)setTimeout(()=>routeQuery(q),450)});
+  window.addEventListener('load',()=>{const sp=new URLSearchParams(location.search),q=sp.get('q'),open=sp.get('open');if(open&&document.getElementById(open))setTimeout(()=>window.openCodeHubWorkspace?.(open),450);else if(q)setTimeout(()=>routeQuery(q),450)});
 })();
 </script>
 

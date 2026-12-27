@@ -16,8 +16,9 @@
 <!-- Google Search Console: paste your verification tag on the next line -->
 <meta name="google-site-verification" content="pJW7fuYYOiJNPryO78kb8SfbRcHPvSVrfqGpDBoktms" />
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JGVEX3X8DP"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JGVEX3X8DP');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JGVEX3X8DP');
+/* the tag itself loads after the page is ready, so it never delays the first view */
+addEventListener('load',function(){var go=function(){var t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtag/js?id=G-JGVEX3X8DP';document.head.appendChild(t);};if(window.requestIdleCallback){requestIdleCallback(go,{timeout:2500});}else{setTimeout(go,1200);}});</script>
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#1D4ED8">
 <link rel="canonical" href="https://aamir-hussain-azad.vercel.app/">
@@ -120,7 +121,7 @@
       "primaryImageOfPage": {"@id": "https://aamir-hussain-azad.vercel.app/#photo"},
       "about": {"@id": "https://aamir-hussain-azad.vercel.app/#person"},
       "dateCreated": "2026-10-23",
-      "dateModified": "2026-10-26",
+      "dateModified": "2026-12-27",
       "inLanguage": "en-IN"
     },
     {
@@ -266,6 +267,7 @@
  ]
 }
 </script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","@id":"https://aamir-hussain-azad.vercel.app/#projects","name":"Projects by Aamir Hussain Azad","numberOfItems":7,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"CreativeWork","name":"Agricultural Production & Crop Yield Prediction System","url":"https://indian-crop-optimization-appuction-kqfhgqkn6wfg6qeb44efik.streamlit.app/","description":"End-to-end machine-learning system that estimates crop yield from soil, weather, location and crop data.","creator":{"@id":"https://aamir-hussain-azad.vercel.app/#person"}}},{"@type":"ListItem","position":2,"item":{"@type":"CreativeWork","name":"EstateIQ - Real Estate Price Predictor","url":"https://github.com/Aamiruem/Real-Estate-Price-Predictor","description":"Random Forest price model served by a FastAPI API with a React interface.","creator":{"@id":"https://aamir-hussain-azad.vercel.app/#person"}}},{"@type":"ListItem","position":3,"item":{"@type":"CreativeWork","name":"Arvixa - Online Shopping Marketplace","url":"https://github.com/Aamiruem/Shopping-Cart","description":"Multi-seller store with checkout, sales forecasts and recommendations.","creator":{"@id":"https://aamir-hussain-azad.vercel.app/#person"}}},{"@type":"ListItem","position":4,"item":{"@type":"CreativeWork","name":"Mansik Santulan - Mental Wellness Scores","url":"https://mansik-santulan-scores-1.onrender.com","description":"Dashboard that scores mood, anxiety, sleep and stress with interactive charts.","creator":{"@id":"https://aamir-hussain-azad.vercel.app/#person"}}},{"@type":"ListItem","position":5,"item":{"@type":"CreativeWork","name":"Retail Sales & Customer Analytics","url":"https://retail-sales-customer-fdug7zphhdjmvfoonctdkw.streamlit.app/","description":"Sales trends and customer segments with RFM and K-Means.","creator":{"@id":"https://aamir-hussain-azad.vercel.app/#person"}}},{"@type":"ListItem","position":6,"item":{"@type":"CreativeWork","name":"Professional Email Checker","url":"https://github.com/Aamiruem/Professional-Email-Checker","description":"Email validation tool with a web interface.","creator":{"@id":"https://aamir-hussain-azad.vercel.app/#person"}}},{"@type":"ListItem","position":7,"item":{"@type":"CreativeWork","name":"Zoom Clone - Video Conferencing App","url":"https://github.com/Aamiruem/ApnaCollegeZoomClone","description":"Full-stack real-time video meeting app.","creator":{"@id":"https://aamir-hussain-azad.vercel.app/#person"}}}]}</script>
 <title>Aamir Hussain Azad | AI/ML Engineer &amp; Full-Stack Developer, Gurugram</title>
 <link rel="preload" as="image" href="assets/photos/aamir-work-2.webp" type="image/webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -3613,7 +3615,6 @@ var st=document.createElement('style');st.id='pre-route';st.textContent=hide.joi
     .hero-orbit-stage{grid-template-columns:minmax(0,1fr) minmax(620px,680px) minmax(0,1fr);}
     .hero-orbit-canvas{height:640px;}
     .hero-orbit-canvas .hero-profile-orbit.orbit-one{width:576px;} .hero-orbit-canvas .hero-profile-orbit.orbit-two{width:374px;}
-    .proj-group-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
     .model-showcase-grid{grid-template-columns:minmax(320px,.32fr) minmax(0,1fr) !important;}
   }
 
@@ -3643,6 +3644,75 @@ var st=document.createElement('style');st.id='pre-route';st.textContent=hide.joi
     .sf-contact{grid-column:1/-1; display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px;}
     .sf-contact h4{grid-column:1/-1;}
   }
+
+  /* ===== no spare space: tight section spacing, full rows, equal cards ===== */
+  body.paged main{min-height:0;}
+  section,.codehub-launch-section{padding:clamp(16px,1.6vw,26px) 0;}
+  .running-skills-section{padding:clamp(16px,1.6vw,26px) 0 0;}
+  main>section>.wrap:last-child{padding-bottom:0 !important;}
+  .sf-wrap{padding-top:16px;} #contact .contact-layout,#media .media-note{margin-bottom:0;}
+  .sf-band{margin-bottom:22px;}
+  #experience .exp-item:last-child{padding-bottom:16px;}
+  .proj-group+.proj-group{margin-top:22px;}
+  .feature-project{margin-bottom:20px;}
+  .project-note{margin-top:18px !important;}
+  .at-work{margin-bottom:14px;} .at-work-track{padding-bottom:8px;}
+  #resume .resume-empty-note{margin:8px 0 0 !important;}
+  #resume .resume-shell .career-docs{margin-top:0;}
+  .doc-actions>:last-child:nth-child(odd){grid-column:1/-1;}
+
+  /* project cards: the longest project of a group gets a full-width row, the similar ones share even rows */
+  .proj-group-grid{align-items:stretch; grid-auto-flow:row dense; gap:clamp(14px,1.2vw,20px);}
+  #projects .proj-group-grid .proj-media{flex:1 0 auto; aspect-ratio:auto; display:grid; place-items:center; background:#0F1730;}
+  #projects .proj-group-grid .proj-media svg{height:auto; aspect-ratio:16/10;}
+  #projects .proj-group-grid .proj-body{flex:0 0 auto;}
+  #projects .proj-group-grid .proj-body>p{flex-grow:0;}
+  @media (min-width:641px){
+    .proj-group-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .proj-group-grid>.proj-new{grid-column:1/-1;}
+  }
+  @media (min-width:901px){
+    .proj-group-grid>.proj-new{flex-direction:row;}
+    #projects .proj-group-grid>.proj-new .proj-media{flex:0 0 42%; border-bottom:0; border-right:1px solid var(--line);}
+    #projects .proj-group-grid>.proj-new .proj-body{flex:1 1 0; min-width:0; justify-content:center;}
+  }
+  @media (min-width:1600px){ .proj-group-grid{grid-template-columns:repeat(4,minmax(0,1fr));} }
+  @media (min-width:981px) and (max-width:1100px){ .doc-grid{grid-template-columns:repeat(2,minmax(0,1fr));} }
+
+  /* skills, libraries, videos: the last row is always full */
+  @media (min-width:641px) and (max-width:1100px){
+    .syl-grid:not(:has(.syl-card[hidden]))>.syl-card:last-child:nth-child(odd){grid-column:1/-1;}
+    .lib-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;}
+    .media-gallery:has(>:nth-child(5)){grid-template-columns:repeat(6,minmax(0,1fr));}
+    .media-gallery:has(>:nth-child(5))>*{grid-column:span 2;}
+    .media-gallery:has(>:nth-child(5))>:nth-last-child(-n+2):nth-child(n+4){grid-column:span 3;}
+  }
+  @media (min-width:901px) and (max-width:1100px){ .lib-grid{grid-template-columns:repeat(5,minmax(0,1fr)) !important;} }
+  @media (min-width:1101px){ .media-gallery:has(>:nth-child(5)){grid-template-columns:repeat(5,minmax(0,1fr));} }
+
+  /* resume: the side cards grow to the height of the resume beside them */
+  @media (min-width:1101px){
+    #resume .resume-shell.resume-shell{align-items:stretch !important;}
+    #resume .rs-side{display:flex; flex-direction:column;}
+    #resume .rs-side>.rs-card{flex:1 1 auto;}
+    #resume .rs-side>.rs-me{flex:0 0 auto;}
+    #resume .rs-side>.rs-cta{align-content:center;}
+  }
+
+  /* photo dots: small to look at, large enough to tap */
+  .photo-dots{gap:0; margin-top:4px;}
+  .photo-dots button,.photo-dots button.on{width:auto; min-width:26px; height:26px; padding:0 4px; background:none; display:grid; place-items:center;}
+  .photo-dots button::before{content:''; width:9px; height:9px; border-radius:999px; background:rgba(var(--c-violet),.45); transition:width .3s ease;}
+  .photo-dots button.on::before{width:26px; background:linear-gradient(90deg,#3B82F6,#EC4899);}
+
+  /* CodeHub tab: tiles into each workspace */
+  .ch-tiles{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-top:16px;}
+  .ch-tiles a{display:grid; grid-template-columns:46px minmax(0,1fr); gap:2px 14px; align-content:center; padding:18px; border-radius:16px; text-decoration:none; color:var(--text); background:linear-gradient(135deg,rgba(var(--tc),.14),transparent 60%),var(--panel); border:1px solid rgba(var(--tc),.38); transition:transform .18s ease, border-color .18s ease;}
+  .ch-tiles a:hover,.ch-tiles a:focus-visible{transform:translateY(-3px); border-color:rgb(var(--tc));}
+  .ch-tiles i{grid-row:1/3; width:46px; height:46px; display:grid; place-items:center; border-radius:13px; font-style:normal; font-size:22px; background:rgba(var(--tc),.18);}
+  .ch-tiles b{font:700 16px var(--font-head); align-self:end;} .ch-tiles span{font-size:13.5px; line-height:1.5; color:var(--muted);}
+  @media (max-width:1024px){ .ch-tiles{grid-template-columns:repeat(2,minmax(0,1fr));} }
+  @media (max-width:560px){ .ch-tiles{grid-template-columns:minmax(0,1fr); gap:10px;} .ch-tiles a{padding:14px;} }
 </style>
 </head>
 <body>
@@ -4832,6 +4902,14 @@ var st=document.createElement('style');st.id='pre-route';st.textContent=hide.joi
         <a class="btn ghost" href="#projects">Continue to Projects ↓</a>
       </div>
     </div>
+    <nav class="ch-tiles" aria-label="CodeHub workspaces">
+      <a href="codehub/?open=mlNotes" target="_blank" rel="noopener" style="--tc:var(--c-blue)"><i aria-hidden="true">&#128202;</i><b>Machine learning notes</b><span>Formulas, complete code, dry runs and interview Q&amp;A.</span></a>
+      <a href="codehub/?open=notes" target="_blank" rel="noopener" style="--tc:var(--c-violet)"><i aria-hidden="true">&#129513;</i><b>DSA notes</b><span>Learn the logic, then trace the code step by step.</span></a>
+      <a href="codehub/?open=striverSheet" target="_blank" rel="noopener" style="--tc:var(--c-pink)"><i aria-hidden="true">&#128221;</i><b>Striver A2Z sheet</b><span>Problems grouped by topic, with solutions.</span></a>
+      <a href="codehub/?open=aimlNotes" target="_blank" rel="noopener" style="--tc:var(--c-teal)"><i aria-hidden="true">&#129504;</i><b>AI knowledge</b><span>Deep learning, NLP, transformers, RAG and MLOps.</span></a>
+      <a href="practice/" target="_blank" rel="noopener" style="--tc:var(--c-green)"><i aria-hidden="true">&#9000;&#65039;</i><b>DSA practice hub</b><span>Solutions in Python, Java, C++ and JavaScript.</span></a>
+      <a href="codehub/?open=projects" target="_blank" rel="noopener" style="--tc:var(--c-amber)"><i aria-hidden="true">&#128640;</i><b>Working projects</b><span>Algorithms and applied AI/ML, with code.</span></a>
+    </nav>
   </div>
 </section>
 
@@ -7151,7 +7229,7 @@ var st=document.createElement('style');st.id='pre-route';st.textContent=hide.joi
     var list=[document.querySelector('.hero-profile-card img').getAttribute('src')].concat(extraPhotos()); if(list.length<2) return;
     list.forEach(function(src,i){
       var f=document.createElement('figure'); f.className='aw-item'; f.tabIndex=0; f.setAttribute('role','button'); f.setAttribute('aria-label','Open photo '+(i+1)+' full size');
-      var im=new Image(); im.src=src; im.alt='Aamir Hussain Azad at work, photo '+(i+1); im.loading='lazy'; im.decoding='async'; f.appendChild(im);
+      var im=new Image(); im.loading='lazy'; im.decoding='async'; im.alt='Aamir Hussain Azad at work, photo '+(i+1); im.src=src; f.appendChild(im);
       var open=function(){ if(!lb||!lb.showModal) return; lb.querySelector('img').src=src; lb.querySelector('img').alt=im.alt; lb.showModal(); };
       f.addEventListener('click',open); f.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); open(); } });
       track.appendChild(f);

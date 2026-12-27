@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://aamir-hussain-azad.vercel.app/</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <image:image><image:loc>https://aamir-hussain-azad.vercel.app/assets/aamir-hussain-azad.webp</image:loc></image:image>
     <image:image><image:loc>https://aamir-hussain-azad.vercel.app/assets/photos/aamir-work-2.webp</image:loc></image:image>
     <image:image><image:loc>https://aamir-hussain-azad.vercel.app/assets/og-image.jpg</image:loc></image:image>
@@ -63,8 +63,8 @@
       <video:publication_date>2026-10-18T09:00:00+05:30</video:publication_date>
     </video:video>
   </url>
-  <url><loc>https://aamir-hussain-azad.vercel.app/profile/</loc><lastmod>2026-10-26</lastmod></url>
-  <url><loc>https://aamir-hussain-azad.vercel.app/resume/</loc><lastmod>2026-10-26</lastmod></url>
-  <url><loc>https://aamir-hussain-azad.vercel.app/codehub/</loc><lastmod>2026-10-26</lastmod></url>
-  <url><loc>https://aamir-hussain-azad.vercel.app/practice/</loc><lastmod>2026-10-26</lastmod></url>
+  <url><loc>https://aamir-hussain-azad.vercel.app/profile/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://aamir-hussain-azad.vercel.app/resume/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://aamir-hussain-azad.vercel.app/codehub/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://aamir-hussain-azad.vercel.app/practice/</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>
