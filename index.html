@@ -3817,6 +3817,24 @@ var st=document.createElement('style');st.id='pre-route';st.textContent=hide.joi
     #resume .onepage-frame{width:100%; max-width:none;}
     #resume .doc-html{max-width:1120px; font-size:16px; min-height:0;}
   }
+  /* contact cards: icon, name and action on one row, address below */
+  #contact .contact-card{display:grid !important; grid-template-columns:40px minmax(0,1fr) auto; column-gap:12px; row-gap:0; align-content:center; min-height:0 !important; padding:14px 16px !important;}
+  #contact .contact-card::after{content:none;}
+  #contact .contact-card .contact-icon{grid-column:1; grid-row:1/3; width:40px; height:40px; margin:0 !important; align-self:center;}
+  #contact .contact-card .contact-label{grid-column:2; grid-row:1; margin:0 !important; align-self:end; white-space:nowrap;}
+  #contact .contact-card .contact-meta{display:contents;}
+  #contact .contact-card .contact-tag{grid-column:2/-1; grid-row:2; justify-self:start; align-self:start; margin-top:3px; padding:1px 8px; border-radius:99px; font-size:11px; line-height:1.5; white-space:nowrap;}
+  #contact .contact-card .contact-action{grid-column:3; grid-row:1; align-self:end; white-space:nowrap;}
+  #contact .contact-card .contact-value{grid-column:1/-1; grid-row:3; margin:10px 0 0 !important;}
+  .cf-head>i,.df-title>i{flex:none;}
+  @media (min-width:1200px){ #contact .contact-form-panel{margin-top:0;} }
+  @media (min-width:1200px) and (max-width:1599px){ #contact .contact-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr) !important;} }
+  @media (min-width:1200px) and (max-width:1339px){ #contact .contact-card .contact-action{display:none;} }
+  /* video cards: the picture stays clear until the video plays */
+  .showcase-card{position:relative;}
+  .showcase-card.is-idle video{cursor:pointer;}
+  .showcase-card.is-idle::before{content:''; position:absolute; z-index:1; inset:0 0 auto 0; aspect-ratio:16/9; pointer-events:none;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Ccircle cx='22' cy='22' r='21' fill='%23fff' fill-opacity='.94'/%3E%3Cpath d='M18 14.5v15l12-7.5z' fill='%231D4ED8'/%3E%3C/svg%3E") no-repeat right 12px top 12px/40px;}
 </style>
 </head>
 <body>
@@ -7032,11 +7050,14 @@ var st=document.createElement('style');st.id='pre-route';st.textContent=hide.joi
   document.querySelectorAll('.showcase-card').forEach(function(card){
     var player=card.querySelector('video'),audio=card.querySelector('audio'),button=card.querySelector('.showcase-play');
     if(!player||!button)return;
+    // native controls would cover the title on the picture: show them once the video plays
+    player.controls=false;card.classList.add('is-idle');
+    player.addEventListener('click',function(){if(!player.controls)button.click();});
     button.addEventListener('click',function(){
       if(player.paused){document.querySelectorAll('.showcase-card video').forEach(function(other){if(other!==player)other.pause();});player.play().catch(function(){});}
       else player.pause();
     });
-    player.addEventListener('play',function(){if(audio)audio.pause();document.querySelectorAll('.showcase-card audio').forEach(function(other){if(other!==audio)other.pause();});button.textContent='❚❚ Pause video';});
+    player.addEventListener('play',function(){player.controls=true;card.classList.remove('is-idle');if(audio)audio.pause();document.querySelectorAll('.showcase-card audio').forEach(function(other){if(other!==audio)other.pause();});button.textContent='❚❚ Pause video';});
     player.addEventListener('pause',function(){button.textContent='▶ Play video';});
     player.addEventListener('ended',function(){button.textContent='▶ Replay video';});
     if(audio)audio.addEventListener('play',function(){player.pause();document.querySelectorAll('.showcase-card audio').forEach(function(other){if(other!==audio)other.pause();});});
