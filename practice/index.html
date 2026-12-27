@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="google-site-verification" content="pJW7fuYYOiJNPryO78kb8SfbRcHPvSVrfqGpDBoktms">
+<!-- Google Analytics, loaded after the page itself -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-JGVEX3X8DP');
+addEventListener('load',function(){var go=function(){var t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtag/js?id=G-JGVEX3X8DP';document.head.appendChild(t);};if(window.requestIdleCallback){requestIdleCallback(go,{timeout:2500});}else{setTimeout(go,1200);}});</script>
 <!-- Google Search Console: paste your verification tag on the next line -->
-<!-- <meta name="google-site-verification" content="PASTE_CODE_HERE"> -->
 <meta name="description" content="Free DSA practice by Aamir Hussain Azad: Two Sum, Binary Search, Kadane, Sliding Window, DP and more with Python, Java, C++ and JavaScript solutions, step-by-step dry runs and interview Q&amp;A.">
 <meta name="author" content="Aamir Hussain Azad">
 <meta name="robots" content="index,follow,max-image-preview:large">
@@ -27,7 +30,7 @@
 :root{
   --bg:#f6f8fb;--surface:#ffffff;--surface2:#f1f5f9;--hover:#eef3ff;
   --line:#e3e8ef;--line2:#cfd8e3;
-  --text:#0f172a;--muted:#475569;--faint:#64748b;
+  --text:#0f172a;--muted:#475569;--faint:#566377;
   --brand:#2563eb;--brand-soft:#eaf1ff;--accent:#0d9488;--accent-soft:#e6f7f5;
   --ok:#047857;--ok-soft:#e7f6ef;--warn:#b45309;--warn-soft:#fdf3e4;--bad:#b91c1c;--bad-soft:#fdecec;
   --code-bg:#0b1220;--code-fg:#dbe7f7;--code-line:#1e293b;--code-kw:#7dd3fc;--code-str:#86efac;--code-num:#fbbf24;--code-com:#64748b;--code-fn:#c4b5fd;
@@ -36,12 +39,12 @@
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0b1220;--surface:#111a2e;--surface2:#16213a;--hover:#1b2847;--line:rgba(148,163,184,.16);--line2:rgba(148,163,184,.28);
-  --text:#e8eef7;--muted:#a3b3c9;--faint:#7d8ea8;--brand:#4f8cff;--brand-soft:rgba(79,140,255,.15);--accent:#2dd4bf;--accent-soft:rgba(45,212,191,.13);
+  --text:#e8eef7;--muted:#a3b3c9;--faint:#93a4bd;--brand:#4f8cff;--brand-soft:rgba(79,140,255,.15);--accent:#2dd4bf;--accent-soft:rgba(45,212,191,.13);
   --ok:#34d399;--ok-soft:rgba(52,211,153,.13);--warn:#f5b445;--warn-soft:rgba(245,180,69,.13);--bad:#f87171;--bad-soft:rgba(248,113,113,.13);
   --code-bg:#070d19;--code-line:#1b2740;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0b1220;--surface:#111a2e;--surface2:#16213a;--hover:#1b2847;--line:rgba(148,163,184,.16);--line2:rgba(148,163,184,.28);
-  --text:#e8eef7;--muted:#a3b3c9;--faint:#7d8ea8;--brand:#4f8cff;--brand-soft:rgba(79,140,255,.15);--accent:#2dd4bf;--accent-soft:rgba(45,212,191,.13);
+  --text:#e8eef7;--muted:#a3b3c9;--faint:#93a4bd;--brand:#4f8cff;--brand-soft:rgba(79,140,255,.15);--accent:#2dd4bf;--accent-soft:rgba(45,212,191,.13);
   --ok:#34d399;--ok-soft:rgba(52,211,153,.13);--warn:#f5b445;--warn-soft:rgba(245,180,69,.13);--bad:#f87171;--bad-soft:rgba(248,113,113,.13);
   --code-bg:#070d19;--code-line:#1b2740;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);color-scheme:dark}
 *{box-sizing:border-box}
@@ -52,7 +55,7 @@ button{cursor:pointer}
 :focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 a{color:var(--brand)}
 .gutter{padding-left:max(16px,2.5vw,env(safe-area-inset-left,0px));padding-right:max(16px,2.5vw,env(safe-area-inset-right,0px))}
-.wrap{max-width:1840px;margin:0 auto}
+.wrap{max-width:none;margin:0 auto}
 
 /* App bar */
 .bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
@@ -75,8 +78,8 @@ a{color:var(--brand)}
 .intro{padding-block:28px 20px}
 .intro .wrap{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
 .eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
-.intro h1{font-size:clamp(28px,3.6vw,40px);margin-top:6px}
-.intro p{color:var(--muted);max-width:62ch;margin:8px 0 0}
+.intro h1{font-size:clamp(28px,3.2vw,56px);margin-top:6px}
+.intro p{color:var(--muted);font-size:clamp(15px,.9vw,18px);max-width:84ch;margin:8px 0 0;text-wrap:pretty}
 .stats{display:flex;gap:10px;flex-wrap:wrap}
 .stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 16px;min-width:110px}
 .stat b{display:block;font-family:var(--f-display);font-size:22px;color:var(--brand);font-variant-numeric:tabular-nums}
@@ -90,7 +93,7 @@ a{color:var(--brand)}
 .field:focus{border-color:var(--brand);outline:0;box-shadow:0 0 0 3px var(--brand-soft)}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
 .chip{border:1px solid var(--line2);background:var(--surface);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:600;color:var(--muted)}
-.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip[aria-pressed="true"],.btn.primary{background:#2563eb;border-color:#2563eb;color:#fff}
 .prog{font-size:13px;color:var(--muted);display:grid;gap:6px}
 .prog .track{height:6px;border-radius:9px;background:var(--surface2);overflow:hidden}
 .prog .track i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--accent));width:0;transition:width .3s}
@@ -178,7 +181,8 @@ a{color:var(--brand)}
 .qa .wrap{padding-bottom:32px}
 .qa-tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
 .qa-tools .field{flex:1 1 260px}
-.qlist{display:grid;gap:10px}
+.qlist{display:grid;gap:10px;align-items:start}
+@media (min-width:1200px){.qlist{grid-template-columns:repeat(2,minmax(0,1fr))}.ws .wrap{grid-template-columns:clamp(300px,19vw,400px) minmax(0,1fr)}}
 details.q{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
 details.q summary{list-style:none;cursor:pointer;padding:14px 18px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center}
 details.q summary::-webkit-details-marker{display:none}
@@ -212,11 +216,12 @@ details.q .ans code{font-family:var(--f-mono);font-size:13px;background:var(--su
     </a>
     <div class="views" role="tablist" aria-label="Section">
       <button id="v-problems" role="tab" aria-selected="true" data-view="problems">Problems</button>
-      <button id="v-qa" role="tab" aria-selected="false" data-view="qa">Interview Q&amp;A</button>
+      <button id="v-qa" role="tab" aria-selected="false" data-view="qa" translate="no" class="notranslate">Interview Q&amp;A</button>
     </div>
     <nav class="links" aria-label="Other sites">
       <a class="lnk" href="../" target="_blank" rel="noopener">← <span>Portfolio</span></a>
       <a class="lnk" href="../codehub/" target="_blank" rel="noopener"><span>CodeHub</span> ↗</a>
+      <button class="icon-btn" type="button" data-cmdk hidden aria-label="Search this site" title="Search (Ctrl+K)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button>
       <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
     </nav>
   </div>
@@ -232,7 +237,7 @@ details.q .ans code{font-family:var(--f-mono);font-size:13px;background:var(--su
     <div class="stats" aria-label="Progress">
       <div class="stat"><b id="sTotal">0</b><span>Problems</span></div>
       <div class="stat"><b id="sSolved">0</b><span>Solved here</span></div>
-      <div class="stat"><b id="sQa">0</b><span>Interview Q&amp;A</span></div>
+      <div class="stat"><b id="sQa">0</b><span translate="no" class="notranslate">Interview Q&amp;A</span></div>
     </div>
   </div>
 </section>
@@ -1005,5 +1010,6 @@ $('#qSearch').oninput=renderQA;
 renderStats();renderQA();select(store.get('ph_cur',P[0].id));
 </script>
 
+<script src="../assets/site.js" defer></script>
 </body>
 </html>
