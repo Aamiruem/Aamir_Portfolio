@@ -107,15 +107,16 @@ addEventListener('load',function(){var go=function(){var t=document.createElemen
   .embed,.embed body{background:#fff}.embed .toolbar{display:none}.embed .page{margin:0 auto;box-shadow:none;width:auto;max-width:210mm;min-height:0;padding:8mm 7mm}
   /* computers: use the whole screen (the printed / PDF page stays one A4 sheet) */
   @media screen and (min-width:1100px){
-    html:not(.embed) .page{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);column-gap:clamp(32px,3vw,64px);align-content:start;width:auto;min-height:0;margin:clamp(16px,1.6vw,32px) clamp(20px,3.6vw,84px);padding:clamp(28px,2.6vw,56px);border-radius:18px;zoom:1.18}
-    html:not(.embed) .page>header,html:not(.embed) .foot{grid-column:1/-1}
-    html:not(.embed) .page>section{grid-column:1}
-    html:not(.embed) .page>section:nth-of-type(2){grid-column:2;grid-row:2/span 2}
-    html:not(.embed) .two{grid-column:2;grid-row:4;display:block}
-    html:not(.embed) section{margin-top:14px}
-    html:not(.embed) .skills{grid-template-columns:1fr;gap:0}html:not(.embed) .skills>span{margin-bottom:9px}
-    html:not(.embed) .item,html:not(.embed) .proj{margin-bottom:9px}
+    .page{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);column-gap:clamp(32px,3vw,64px);align-content:start;width:auto;min-height:0;margin:clamp(16px,1.6vw,32px) clamp(20px,3.6vw,84px);padding:clamp(28px,2.6vw,56px);border-radius:18px;zoom:1.18}
+    .page>header,.foot{grid-column:1/-1}
+    .page>section{grid-column:1}
+    .page>section:nth-of-type(2){grid-column:2;grid-row:2/span 2}
+    .two{grid-column:2;grid-row:4;display:block}
+    section{margin-top:14px}
+    .skills{grid-template-columns:1fr;gap:0}.skills>span{margin-bottom:9px}
+    .item,.proj{margin-bottom:9px}
   }
+  @media screen and (min-width:1100px){ .embed .page{max-width:none;margin:0;padding:clamp(22px,2vw,40px);border-radius:0;box-shadow:none;zoom:1.1} html:not(.embed) .page{margin-inline:clamp(12px,1.3vw,32px)} }
   @page{size:A4;margin:0}
   @media print{
     html{background:#fff}
